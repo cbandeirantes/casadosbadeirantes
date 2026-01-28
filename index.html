@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa dos Bandeirantes</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1 id="house"></h1>
+  <p id="welcome"></p>
+
+  <div class="menu">
+    <button onclick="show('a_casa')">🏡 A Casa</button>
+    <button onclick="show('regras')">📜 Regras</button>
+    <button onclick="show('comodidades')">🪑 O que tem aqui</button>
+    <button onclick="show('localizacao')">📍 Localização</button>
+    <button onclick="show('contato')">📞 Contato</button>
+      <button onclick="show('onde_comer')">🍽️ Onde comer</button>
+    <button onclick="show('o_que_fazer')">🚶‍♂️ O que fazer</button>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
